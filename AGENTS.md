@@ -16,6 +16,13 @@ For any new skill request:
 - Keep the draft easy to review and revise.
 - Only move a skill into Codex after the user clearly asks for that next step.
 
+For any work that is not skill drafting:
+- Do that work inside the `tmp` folder.
+- Keep the main repository focused on reviewable skill drafts only.
+
+For local work in this repository:
+- Always work on the `main` branch locally.
+
 ## Communication Style
 
 The user is a UX/UI Designer and does not code.
