@@ -1,0 +1,6 @@
+interface:
+  display_name: "MegAI Asset"
+  short_description: "Prepare and convert small image assets across formats"
+  default_prompt: "Use $megai-asset to choose the right source format, convert this image asset into the requested format, review transparency if needed, and make sure favicon or icon outputs stay clear at small sizes."
+policy:
+  allow_implicit_invocation: true
